@@ -41,7 +41,7 @@
     "lotteryDate": "2026-11-03T06:00:00+08:00",
     "paymentDeadline": "2026-11-10T06:00:00+08:00",
     "pickupStart": "2027-03-18T06:00:00+08:00",
-    "feeText": "全馬約 NT$1,800（估計）",
+    "feeText": "全馬 NT$1,500／10K NT$800（另付晶片押金 NT$100）",
     "websiteURL": "https://www.wanjinshi-marathon.com.tw",
     "lastVerified": "2026-12-21T06:00:00+08:00",
     "note": "金標籤賽事，沿海賽道，採抽籤制。備取轉正繳費至 11/18；領物資 3/18–3/20 於新莊體育館。",
@@ -90,7 +90,7 @@
     "distances": [
       "全馬 42K",
       "半馬 21K",
-      "13K",
+      "12K",
       "3K"
     ],
     "raceDate": "2027-01-10T06:00:00+08:00",
@@ -147,7 +147,7 @@
     "distances": [
       "全馬 42K",
       "半馬 21K",
-      "10K"
+      "5K"
     ],
     "raceDate": "2027-01-10T06:00:00+08:00",
     "registrationStart": "2026-09-21T06:00:00+08:00",
@@ -158,7 +158,7 @@
     "feeText": "依組別（估計）",
     "websiteURL": "https://irunner.biji.co/2027KHM",
     "lastVerified": "2026-12-21T06:00:00+08:00",
-    "note": "南部代表性全馬賽事，與渣打臺北公益馬拉松同日舉行。",
+    "note": "南部代表性全馬賽事，與渣打臺北公益馬拉松同日舉行。1/9（六）為 5K 休閒組與親子組，1/10（日）為全馬與半馬。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
@@ -455,7 +455,7 @@
     "distances": [
       "全馬 42K",
       "半馬 21K",
-      "10K"
+      "11K"
     ],
     "raceDate": "2027-10-03T06:00:00+08:00",
     "registrationStart": null,
@@ -483,10 +483,10 @@
     "distances": [
       "全馬 42K",
       "半馬 21K",
-      "11K"
+      "10K"
     ],
     "raceDate": "2027-01-17T06:00:00+08:00",
-    "registrationStart": "2026-07-14T06:00:00+08:00",
+    "registrationStart": "2026-07-06T06:00:00+08:00",
     "registrationEnd": "2026-10-30T06:00:00+08:00",
     "lotteryDate": null,
     "paymentDeadline": null,
@@ -568,7 +568,7 @@
     "distances": [
       "半馬 21K",
       "10K",
-      "5K"
+      "4K"
     ],
     "raceDate": "2027-01-01T06:00:00+08:00",
     "registrationStart": null,
@@ -596,7 +596,8 @@
     "distances": [
       "全馬 42K",
       "半馬 21K",
-      "10K"
+      "12K",
+      "4K"
     ],
     "raceDate": "2027-11-21T06:00:00+08:00",
     "registrationStart": null,
@@ -623,8 +624,8 @@
     "location": "新北市新北大都會公園",
     "distances": [
       "半馬 21K",
-      "10K",
-      "5K"
+      "10.5K",
+      "4.5K"
     ],
     "raceDate": "2027-01-03T06:00:00+08:00",
     "registrationStart": null,
@@ -680,7 +681,7 @@
     "distances": [
       "半馬 21K",
       "10K",
-      "5K"
+      "3.5K"
     ],
     "raceDate": "2027-01-17T06:00:00+08:00",
     "registrationStart": "2026-09-17T06:00:00+08:00",
@@ -707,11 +708,11 @@
     "location": "屏東縣高樹鄉新豐親水公園",
     "distances": [
       "全馬 42K",
-      "半馬 21K",
+      "半馬 22K",
       "10K"
     ],
     "raceDate": "2027-02-27T06:00:00+08:00",
-    "registrationStart": "2026-11-15T06:00:00+08:00",
+    "registrationStart": "2026-08-15T06:00:00+08:00",
     "registrationEnd": "2026-12-31T06:00:00+08:00",
     "lotteryDate": null,
     "paymentDeadline": null,
@@ -816,7 +817,7 @@
   {
     "id": "dahu-strawberry-2027",
     "name": "浪漫台三 戀戀大湖草莓文化嘉年華馬拉松",
-    "region": "北部",
+    "region": "中部",
     "location": "苗栗縣大湖酒莊對面廣場",
     "distances": [
       "全馬 42K",
@@ -848,7 +849,9 @@
     "location": "嘉義市蘭潭音樂噴泉",
     "distances": [
       "超馬 100K",
-      "超馬 50K"
+      "超馬 76K",
+      "超馬 50K",
+      "全馬 42K"
     ],
     "raceDate": "2027-02-28T06:00:00+08:00",
     "registrationStart": "2026-07-01T06:00:00+08:00",
@@ -856,9 +859,9 @@
     "lotteryDate": null,
     "paymentDeadline": null,
     "pickupStart": null,
-    "feeText": "依組別（估計）",
+    "feeText": "100K NT$3,700／76K NT$3,400／50K NT$2,400／42K NT$1,600（早鳥各減 NT$200）",
     "websiteURL": "https://running.biji.co/?act=info&cid=12943&q=competition",
-    "lastVerified": "2026-12-21T06:00:00+08:00",
+    "lastVerified": "2026-12-25T06:00:00+08:00",
     "note": "經典百 K 山路超馬，奮起湖為 100K 折返點附近。報名分為早鳥 7/1–8/15 與一般 8/16–10/15。",
     "scope": "國內",
     "majorTier": "非Majors",
@@ -904,7 +907,7 @@
     "distances": [
       "全馬 42K",
       "半馬 21K",
-      "10K"
+      "8K"
     ],
     "raceDate": "2027-03-07T06:00:00+08:00",
     "registrationStart": "2026-11-18T06:00:00+08:00",
@@ -931,8 +934,10 @@
     "location": "臺南市關廟區大亞電線電纜臺南總公司",
     "distances": [
       "全馬 42K",
+      "30K",
       "半馬 21K",
-      "10K"
+      "14K",
+      "7K"
     ],
     "raceDate": "2027-03-21T06:00:00+08:00",
     "registrationStart": "2026-10-16T06:00:00+08:00",
@@ -940,9 +945,9 @@
     "lotteryDate": null,
     "paymentDeadline": null,
     "pickupStart": null,
-    "feeText": "依組別（估計）",
+    "feeText": "一般組：42K 1,400／30K 1,200／21K 1,100／14K 900／7K 800 元；永續組：1,200／1,000／900／700／600 元",
     "websiteURL": "https://running.biji.co/?act=info&cid=13121&q=competition",
-    "lastVerified": "2026-12-21T06:00:00+08:00",
+    "lastVerified": "2026-12-25T06:00:00+08:00",
     "note": "鳳梨文化主題，ESG 永續賽事。",
     "scope": "國內",
     "majorTier": "非Majors",
@@ -1183,7 +1188,7 @@
     "distances": [
       "半馬 21K",
       "10K",
-      "5K"
+      "4K"
     ],
     "raceDate": "2027-04-11T06:00:00+08:00",
     "registrationStart": "2026-12-11T06:00:00+08:00",
@@ -1321,9 +1326,9 @@
     "region": "北部",
     "location": "新竹縣橫山鄉愛情森林公園（合興車站旁）",
     "distances": [
+      "全馬 42K",
       "半馬 21K",
-      "10K",
-      "5K"
+      "8.5K"
     ],
     "raceDate": "2027-04-25T06:00:00+08:00",
     "registrationStart": "2026-12-01T06:00:00+08:00",
@@ -1331,9 +1336,9 @@
     "lotteryDate": null,
     "paymentDeadline": null,
     "pickupStart": null,
-    "feeText": "依組別（估計）",
+    "feeText": "全馬 NT$1,500／半馬 NT$1,300／8.5K NT$1,100（另付晶片押金 NT$100）",
     "websiteURL": "https://lohasnet.tw/HsinchuTungRun2027/",
-    "lastVerified": "2026-12-21T06:00:00+08:00",
+    "lastVerified": "2026-12-25T06:00:00+08:00",
     "note": "位於新竹橫山，一律採郵寄報到。",
     "scope": "國內",
     "majorTier": "非Majors",
@@ -1398,7 +1403,7 @@
     "entryMethod": "",
     "timeZoneNote": "",
     "sportType": "路跑",
-    "transportInfo": "會場就在高鐵雲林站旁，搭高鐵至雲林站後步行即可抵達，也可搭火車至斗六站或虎尾站再轉乘公車、計程車。站區周邊停車空間賽日容易額滿，開車或騎車請提早到場。清晨集合時間早，高鐵與火車首班車可能趕不上，建議前一晚住宿虎尾或斗六一帶。（會場與交通以主辦單位當屆公告為準）"
+    "transportInfo": "會場就在高鐵雲林站旁，搭高鐵至雲林站後步行即可抵達，也可搭火車至斗六站或斗南站再轉乘公車、計程車。站區周邊停車空間賽日容易額滿，開車或騎車請提早到場。清晨集合時間早，高鐵與火車首班車可能趕不上，建議前一晚住宿虎尾或斗六一帶。（會場與交通以主辦單位當屆公告為準）"
   },
   {
     "id": "hualien-liyutan-2027",
@@ -1467,14 +1472,14 @@
     ],
     "raceDate": "2027-01-30T06:00:00+08:00",
     "registrationStart": "2026-11-11T06:00:00+08:00",
-    "registrationEnd": "2026-12-31T06:00:00+08:00",
+    "registrationEnd": "2026-12-21T06:00:00+08:00",
     "lotteryDate": null,
     "paymentDeadline": null,
     "pickupStart": null,
     "feeText": "10K NT$700／5K NT$500",
     "websiteURL": "https://bao-ming.com/bao-ming/bao-ming/activity.php?pid=7258",
     "lastVerified": "2026-12-21T06:00:00+08:00",
-    "note": "第二屆改至 1 月舉行（首屆為 2026 年 6 月）；報名已額滿。",
+    "note": "第二屆改至 1 月舉行（首屆為 2026 年 6 月）；報名已額滿並提前截止（原訂 12/31）。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
@@ -1503,7 +1508,7 @@
     "feeText": "依組別（估計）",
     "websiteURL": "https://bao-ming.com/bao-ming/bao-ming/activity.php?pid=7239",
     "lastVerified": null,
-    "note": "2027 屆尚未公布，日期依歷屆檔期推估，以主辦單位公告為準。本賽事在冬季舉行，2026 屆為 2 月 1 日；報名時程尚未公布。",
+    "note": "2027 屆尚未公布，日期依歷屆檔期推估，以主辦單位公告為準。本賽事在冬季舉行，2026 屆為 2 月 1 日；報名時程尚未公布。截至 2026/12/25 未查到 2027 屆公告，賽期很可能調整或未舉辦，請勿先訂交通與住宿。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
@@ -1523,15 +1528,15 @@
       "5K"
     ],
     "raceDate": "2027-04-18T06:00:00+08:00",
-    "registrationStart": null,
-    "registrationEnd": null,
+    "registrationStart": "2026-10-01T06:00:00+08:00",
+    "registrationEnd": "2026-12-31T06:00:00+08:00",
     "lotteryDate": null,
     "paymentDeadline": null,
     "pickupStart": null,
-    "feeText": "依組別（估計）",
+    "feeText": "21K NT$1,050／10K NT$850／5K NT$600（另付晶片押金 NT$100）",
     "websiteURL": "https://lohasnet.tw/Sunfar2027/",
-    "lastVerified": "2026-12-21T06:00:00+08:00",
-    "note": "第五屆賽事，報名起訖時間以官方報名頁公告為準。",
+    "lastVerified": "2026-12-25T06:00:00+08:00",
+    "note": "第五屆賽事。報名期間為 2026/10/1–12/31（依路跑行事曆），各組額滿提前截止，請以官方報名頁為準。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
@@ -1586,7 +1591,7 @@
     "feeText": "依組別（估計）",
     "websiteURL": null,
     "lastVerified": null,
-    "note": "2027 屆尚未公布，日期依歷屆檔期推估，以主辦單位公告為準。2026 屆於 1 月 18 日舉行，主辦單位為澎湖縣政府。",
+    "note": "2027 屆尚未公布，日期依歷屆檔期推估，以主辦單位公告為準。2026 屆於 1 月 18 日舉行，主辦單位為澎湖縣政府。截至 2026/12/25 未查到 2027 屆公告，賽期很可能調整或未舉辦，請勿先訂交通與住宿。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
@@ -1613,7 +1618,7 @@
     "pickupStart": null,
     "feeText": "21.1K NT$1,000／13.14K NT$800／5.2K NT$700",
     "websiteURL": "https://irunner.biji.co/JijiTownship2027",
-    "lastVerified": "2026-12-21T06:00:00+08:00",
+    "lastVerified": "2026-12-25T06:00:00+08:00",
     "note": "賽道行經綠色隧道；物資統一郵寄。",
     "scope": "國內",
     "majorTier": "非Majors",
@@ -1794,7 +1799,7 @@
     "id": "taoyuan-pearl-coast-2027",
     "name": "桃園大觀盃珍珠海岸超半程馬拉松",
     "region": "北部",
-    "location": "桃園市觀音區",
+    "location": "桃園市大園區竹圍漁港（2026 會場）",
     "distances": [
       "超半馬 25K",
       "10K",
@@ -1816,7 +1821,7 @@
     "entryMethod": "",
     "timeZoneNote": "",
     "sportType": "路跑",
-    "transportInfo": "觀音海岸一帶無捷運與火車站，可搭火車至中壢站或桃園站轉乘公車、計程車前往，或自行開車經台61線前往會場。濱海地區停車位有限，賽日道路可能交管，建議提早抵達。清晨公車班次少、難以銜接集合時間，建議前一晚住宿觀音、中壢一帶或共乘前往。（會場與交通以主辦單位當屆公告為準）"
+    "transportInfo": "2026 屆會場在大園竹圍漁港，可搭機場捷運至坑口站或火車至桃園站，再轉乘公車或計程車前往，也可自行開車經台61線前往。漁港周邊停車位有限，賽日道路可能交管，建議提早抵達。清晨公車班次少、難以銜接集合時間，建議前一晚住宿大園或桃園市區，或共乘前往。（會場與交通以主辦單位當屆公告為準）"
   },
   {
     "id": "pocari-run-2027",
@@ -1902,7 +1907,7 @@
   {
     "id": "nanzhuang-2027",
     "name": "苗栗南庄山水悠遊行路跑",
-    "region": "北部",
+    "region": "中部",
     "location": "苗栗縣南庄鄉",
     "distances": [
       "半馬 21K",
@@ -1931,11 +1936,11 @@
     "id": "hualien-pacific-valley-2027",
     "name": "花蓮太平洋縱谷半程馬拉松",
     "region": "東部",
-    "location": "花蓮縣吉安鄉",
+    "location": "花蓮市美崙田徑場（2026 會場）",
     "distances": [
-      "全馬 42K",
       "半馬 21K",
-      "10K"
+      "10K",
+      "5K"
     ],
     "raceDate": "2027-09-18T06:00:00+08:00",
     "registrationStart": null,
@@ -1946,14 +1951,14 @@
     "feeText": "依組別（估計）",
     "websiteURL": "https://www.pacific-valleymarathon.com/",
     "lastVerified": null,
-    "note": "2027 屆尚未公布，日期依歷屆檔期推估，以主辦單位公告為準。2026 屆於 9 月 19 日在美崙田徑場舉行，歷屆多在 9 月中旬週六舉行。",
+    "note": "2027 屆尚未公布，日期依 2026 屆檔期推估，以主辦單位公告為準。往年於 11 月下旬舉行，2026 屆提前至 9 月 19 日在美崙田徑場舉行，2027 檔期仍可能調整。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
     "entryMethod": "",
     "timeZoneNote": "",
     "sportType": "路跑",
-    "transportInfo": "可搭火車至花蓮站或吉安站，再轉乘公車或計程車前往會場，實際集合地點請依當屆公告確認。會場周邊停車位有限，賽日道路可能交管，建議提早抵達。清晨公車班次少，外地跑者建議前一晚住宿花蓮市或吉安一帶。（會場與交通以主辦單位當屆公告為準）"
+    "transportInfo": "可搭火車至花蓮站，再轉乘公車或計程車前往會場，實際集合地點請依當屆公告確認。會場周邊停車位有限，賽日道路可能交管，建議提早抵達。清晨公車班次少，外地跑者建議前一晚住宿花蓮市區。（會場與交通以主辦單位當屆公告為準）"
   },
   {
     "id": "garmin-run-taipei-2027",
@@ -2098,7 +2103,7 @@
     "id": "pingtung-bike-road-2027",
     "name": "屏東馬拉松",
     "region": "南部",
-    "location": "屏東市（舊賽事）",
+    "location": "屏東縣立體育館（2026 會場）",
     "distances": [
       "全馬 42K",
       "半馬 21K",
@@ -2158,7 +2163,8 @@
     "distances": [
       "全馬 42K",
       "半馬 21K",
-      "10K"
+      "11K",
+      "5K"
     ],
     "raceDate": "2027-04-10T06:00:00+08:00",
     "registrationStart": "2026-11-02T06:00:00+08:00",
@@ -2243,7 +2249,7 @@
     "distances": [
       "半馬 21K",
       "10K",
-      "5K"
+      "4K"
     ],
     "raceDate": "2027-12-05T06:00:00+08:00",
     "registrationStart": null,
@@ -2412,8 +2418,9 @@
     "location": "臺中市清水區紫雲巖廣場",
     "distances": [
       "全馬 42K",
-      "半馬 21K",
-      "10K"
+      "半馬 23K",
+      "12K",
+      "4K"
     ],
     "raceDate": "2027-10-30T06:00:00+08:00",
     "registrationStart": null,
@@ -2521,12 +2528,13 @@
   {
     "id": "tongxiao-pink-2027",
     "name": "通霄粉紅超跑馬拉松",
-    "region": "北部",
+    "region": "中部",
     "location": "苗栗縣通霄海水浴場（通霄鎮通西里海濱路41-1號）",
     "distances": [
       "全馬 42K",
-      "半馬 21K",
-      "10K"
+      "半馬 22.5K",
+      "12K",
+      "4.5K"
     ],
     "raceDate": "2027-12-12T06:00:00+08:00",
     "registrationStart": null,
@@ -2580,9 +2588,10 @@
     "region": "北部",
     "location": "桃園市大溪區福安國小",
     "distances": [
-      "越野 50K",
-      "越野 25K",
-      "越野 10K"
+      "越野 35K",
+      "越野 23K",
+      "越野 12K",
+      "越野 5K"
     ],
     "raceDate": "2027-01-03T06:00:00+08:00",
     "registrationStart": "2026-09-19T06:00:00+08:00",
@@ -2592,7 +2601,7 @@
     "pickupStart": null,
     "feeText": "依組別（估計）",
     "websiteURL": "https://www.superace-sport.com/superace/race/11",
-    "lastVerified": "2026-12-21T06:00:00+08:00",
+    "lastVerified": "2026-12-25T06:00:00+08:00",
     "note": "野馬越野系列冬季場。",
     "scope": "國內",
     "majorTier": "非Majors",
@@ -2638,7 +2647,8 @@
     "distances": [
       "全馬 42K",
       "半馬 21K",
-      "10K"
+      "10K",
+      "3K"
     ],
     "raceDate": "2027-12-19T06:00:00+08:00",
     "registrationStart": null,
@@ -2661,7 +2671,7 @@
   {
     "id": "open-run-2027",
     "name": "OPEN! RUN 路跑",
-    "region": "北部",
+    "region": "南部",
     "location": "高雄夢時代時代大道",
     "distances": [
       "11K",
@@ -2889,7 +2899,7 @@
     "scope": "國際",
     "majorTier": "新增Majors",
     "country": "南非",
-    "entryMethod": "待公告（預估先到先得）",
+    "entryMethod": "抽籤",
     "timeZoneNote": "南非比台灣慢 6 小時",
     "sportType": "路跑",
     "transportInfo": "開普敦機場（CPT）可搭 MyCiTi 機場巴士至市中心 Civic Centre 站，或搭計程車、接駁車進城。起終點在 Green Point 的 DHL Stadium 周邊，賽事日通常有官方 MyCiTi 接駁由市中心往返會場（以當屆公告為準）。住宿建議住 Green Point、Sea Point 或 V&A Waterfront 一帶，步行或短程接駁即可到會場。"
@@ -2996,7 +3006,7 @@
     "scope": "國際",
     "majorTier": "非Majors",
     "country": "法國",
-    "entryMethod": "先到先得",
+    "entryMethod": "抽籤",
     "timeZoneNote": "法國比台灣慢 6–7 小時",
     "sportType": "路跑",
     "transportInfo": "巴黎戴高樂機場（CDG）可搭 RER B 線或機場巴士進市區，Orly 機場則搭地鐵 14 號線。起點在香榭麗舍大道，近 George V 與 Franklin D. Roosevelt 站；終點在 Avenue Foch，近 Porte Dauphine 與 Victor Hugo 站。住宿建議選地鐵 1 號線沿線，兼顧起終點移動。"
@@ -3022,7 +3032,7 @@
     "scope": "國際",
     "majorTier": "非Majors",
     "country": "西班牙",
-    "entryMethod": "先到先得",
+    "entryMethod": "抽籤",
     "timeZoneNote": "西班牙比台灣慢 6–7 小時",
     "sportType": "路跑",
     "transportInfo": "瓦倫西亞機場（VLC）可搭地鐵 3、5 號線直達市中心 Xàtiva、Colón 等站。起終點在藝術科學城（Ciutat de les Arts i les Ciències）一帶，最近車站為 Alameda 地鐵站與 Ciutat Arts i Ciències-Justícia 電車站。住宿建議住舊城區或 Alameda 一帶，搭地鐵、電車前往會場方便。"
@@ -3441,7 +3451,6 @@
     "region": "南部",
     "location": "臺南市安平觀夕平台",
     "distances": [
-      "113",
       "51.5",
       "25.75"
     ],
@@ -3451,7 +3460,7 @@
     "lotteryDate": null,
     "paymentDeadline": null,
     "pickupStart": "2027-02-19T06:00:00+08:00",
-    "feeText": "113 約 NT$6,000（估計）",
+    "feeText": "依組別（估計）",
     "websiteURL": "http://www.ctta.org.tw/tw/event/index.aspx?kind=259",
     "lastVerified": "2026-12-21T06:00:00+08:00",
     "note": "古都安平海濱賽道，春季南部開季賽。領物資 2/19 15:00–17:00 於觀夕平台。",
@@ -3688,11 +3697,11 @@
     "registrationEnd": null,
     "lotteryDate": null,
     "paymentDeadline": null,
-    "pickupStart": "2027-09-09T06:00:00+08:00",
+    "pickupStart": null,
     "feeText": "一般名額已售罄（特殊／慈善名額費用依官網公告）",
     "websiteURL": "https://www.ironman.com/races/im-wales",
     "lastVerified": "2026-12-21T06:00:00+08:00",
-    "note": "2027 屆 9/19 於 Tenby 舉行；一般名額已售罄，僅剩特殊／慈善名額。",
+    "note": "2027 屆 9/19 於 Tenby 舉行；一般名額已售罄，僅剩特殊／慈善名額。報到日期請以官網賽程為準。",
     "scope": "國際",
     "majorTier": "非Majors",
     "country": "英國",
@@ -3759,7 +3768,7 @@
     "region": "南部",
     "location": "高雄西子灣沙灘會館",
     "distances": [
-      "二鐵（距離待公告）"
+      "二鐵 海泳1.2K＋路跑5K"
     ],
     "raceDate": "2027-04-11T06:00:00+08:00",
     "registrationStart": "2026-11-06T06:00:00+08:00",
@@ -3770,7 +3779,7 @@
     "feeText": "依組別（估計）",
     "websiteURL": "https://og.bao-ming.com/og/eb/content/7224",
     "lastVerified": "2026-12-21T06:00:00+08:00",
-    "note": "二鐵為海泳 1.2K＋路跑 5K。",
+    "note": "本賽事為海泳 1.2K＋路跑 5K 的水陸二項，沒有自行車項目。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
@@ -3862,9 +3871,9 @@
     "id": "wuling-cup-2027",
     "name": "TIS 秋季崇越盃武嶺自行車挑戰賽",
     "region": "中部",
-    "location": "南投埔里－武嶺（台14甲）",
+    "location": "南投埔里地理中心碑－武嶺（台14線、台14甲線）",
     "distances": [
-      "武嶺爬坡 55K"
+      "武嶺爬坡 54K"
     ],
     "raceDate": "2027-09-06T06:00:00+08:00",
     "registrationStart": null,
@@ -3874,15 +3883,15 @@
     "pickupStart": null,
     "feeText": "依組別（估計）",
     "websiteURL": null,
-    "lastVerified": "2026-12-21T06:00:00+08:00",
-    "note": "TIS 崇越盃秋季場，2027 年曆公布 9/6；報名時程尚未公布。",
+    "lastVerified": null,
+    "note": "TIS 崇越盃秋季場。2027 年日期有不同說法：曾列 9/6（週一），但 2026/12/24 更新的自行車行事曆仍列「待公布」，請以主辦單位公告為準。歷屆在週一舉行（2025 年 9/1、2026 年 9/14）。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
     "entryMethod": "",
     "timeZoneNote": "",
     "sportType": "自行車",
-    "transportInfo": "賽事自南投埔里出發沿台14甲爬升至武嶺，可搭高鐵至台中站或火車至台中站，轉乘客運至埔里，或自行開車前往埔里集合。單車建議開車載運或事先託運，若搭客運攜車請先向業者確認攜車袋規定；終點在高山武嶺，請事先安排保母車或接駁下山，相關安排以主辦單位公告為準。建議前一晚住埔里並提早休息，賽日清晨集合處停車位有限請提早到。"
+    "transportInfo": "賽事自南投埔里地理中心碑出發，沿台14線、台14甲線爬升至武嶺，可搭高鐵至台中站或火車至台中站，轉乘客運至埔里，或自行開車前往埔里集合。單車建議開車載運或事先託運，若搭客運攜車請先向業者確認攜車袋規定；終點在高山武嶺，請事先安排保母車或接駁下山，相關安排以主辦單位公告為準。建議前一晚住埔里並提早休息，賽日清晨集合處停車位有限請提早到。"
   },
   {
     "id": "96league-taoyuan-2027",
@@ -3902,7 +3911,7 @@
     "feeText": "依組別（估計）",
     "websiteURL": null,
     "lastVerified": null,
-    "note": "2027 屆尚未公布，日期依歷屆檔期推估，以主辦單位公告為準。桃園站月份不固定（2023 年 3 月、2024 年 7 月），報名時程尚未公布。",
+    "note": "2027 屆尚未公布，日期依歷屆檔期推估，以主辦單位公告為準。桃園站月份不固定（2023 年 3 月、2024 年 7 月），報名時程尚未公布。2027 年已知規劃的場次為台北站、武嶺站與日月潭站，未見桃園站，可能不舉辦。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
@@ -3915,10 +3924,11 @@
     "id": "tour-de-east-taiwan-2027",
     "name": "環花東自行車賽",
     "region": "東部",
-    "location": "花蓮海洋公園前台11線9.5K（花蓮-台東）",
+    "location": "花蓮－臺東（起點依當屆公告）",
     "distances": [
-      "環花東 210K",
-      "挑戰組 210K"
+      "環花東365 163K",
+      "花蓮探索 200K",
+      "花蓮探索 100K"
     ],
     "raceDate": "2027-04-09T06:00:00+08:00",
     "registrationStart": null,
@@ -3928,15 +3938,15 @@
     "pickupStart": null,
     "feeText": "依組別（估計）",
     "websiteURL": "https://www.cyclist.org.tw",
-    "lastVerified": "2026-12-21T06:00:00+08:00",
-    "note": "觀光署資料列 4/9 團隊計時賽、4/10 環花東 365 挑戰，完整賽程（可能為 4/9–4/11）以官方簡章為準；報名時程尚未公布。",
+    "lastVerified": "2026-12-25T06:00:00+08:00",
+    "note": "2027 年活動期間為 4/9–4/11，含團隊計時賽、環花東公路賽、環花東 365 挑戰與花蓮探索 200K／100K。距離為 2026 屆參考，各組日期、起點與報名時程以官方簡章為準。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
     "entryMethod": "",
     "timeZoneNote": "",
     "sportType": "自行車",
-    "transportInfo": "起點在花蓮海洋公園前台11線一帶，可搭火車至花蓮站再轉乘公車或計程車前往壽豐一帶會場，賽程往南至臺東。單車建議開車載運，或以攜車袋搭台鐵至花蓮；終點在臺東，回程可安排攜車袋搭台鐵或託運，行李與接駁安排以主辦單位公告為準。建議前一晚住花蓮市或壽豐，賽日清晨台11線有交通管制，請提早到場。"
+    "transportInfo": "起點在花蓮台11線沿線，確切地點依當屆公告，可搭火車至花蓮站再轉乘公車或計程車前往壽豐一帶會場，賽程往南至臺東。單車建議開車載運，或以攜車袋搭台鐵至花蓮；花東公路賽首日終點在臺東，回程可安排攜車袋搭台鐵或託運，行李與接駁安排以主辦單位公告為準。建議前一晚住花蓮市或壽豐，賽日清晨台11線有交通管制，請提早到場。"
   },
   {
     "id": "neverstop-yangjin-2027",
@@ -3968,7 +3978,7 @@
     "id": "tour-de-taipei-2027",
     "name": "環大台北自行車挑戰",
     "region": "北部",
-    "location": "台北市河濱－北海岸",
+    "location": "新北市深坑（2026 起點，2027 依公告）",
     "distances": [
       "環大台北 160K",
       "挑戰組 100K"
@@ -3981,15 +3991,15 @@
     "pickupStart": null,
     "feeText": "依組別（估計）",
     "websiteURL": "https://www.cyclist.org.tw",
-    "lastVerified": null,
-    "note": "2027 屆尚未公布，日期依歷屆 9 月週六檔期推估，以主辦單位公告為準。上屆（2026）9/12 自深坑出發，報名歷屆約 3 月下旬開放。",
+    "lastVerified": "2026-12-25T06:00:00+08:00",
+    "note": "2027 行事曆列 9/11（六）舉行；報名時程尚未公布。上屆（2026）9/12 自深坑出發，報名歷屆約 3 月下旬開放。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
     "entryMethod": "",
     "timeZoneNote": "",
     "sportType": "自行車",
-    "transportInfo": "起點歷屆在臺北河濱一帶、路線往北海岸，集合點依當屆公告，建議搭捷運至鄰近站點後騎車前往集合處。單車可騎乘前往或開車載運，若以攜車袋搭捷運請留意捷運攜車時段與規定；終點距市區較遠，請事先規劃騎乘或接駁返程。賽日多為清晨出發，河濱周邊停車位有限請提早到（會場與交通以主辦單位當屆公告為準）。"
+    "transportInfo": "上屆自新北深坑出發，路線往北海岸，2027 年集合點依公告。可搭捷運至木柵站或動物園站後騎車前往深坑，也可開車載運單車；若以攜車袋搭捷運，請留意捷運攜車時段與規定。賽日多為清晨出發，周邊停車位有限，請提早到並事先規劃返程。（會場與交通以主辦單位當屆公告為準）"
   },
   {
     "id": "zinan-temple-cycling-2027",
@@ -4021,7 +4031,7 @@
     "id": "merida-cup-2027",
     "name": "美利達盃自行車賽",
     "region": "中部",
-    "location": "彰化縣",
+    "location": "依當屆公告（2025 會場為日月潭）",
     "distances": [
       "挑戰組 100K"
     ],
@@ -4041,7 +4051,7 @@
     "entryMethod": "",
     "timeZoneNote": "",
     "sportType": "自行車",
-    "transportInfo": "會場依當屆公告而定，若在彰化舉辦可搭火車至彰化站或員林站再轉乘公車或計程車前往會場。單車建議開車載運，或以攜車袋搭火車攜帶並留意台鐵攜車規定。賽日多為清晨出發，建議前一晚住會場附近，會場停車位有限請提早到（會場與交通以主辦單位當屆公告為準）。"
+    "transportInfo": "會場依當屆公告而定。2025 年在日月潭舉行，可搭高鐵至台中站轉乘客運至日月潭，或自行開車前往。單車建議開車載運，若搭客運攜車請先向業者確認攜車袋規定。賽日多為清晨出發，建議前一晚住會場附近，會場停車位有限請提早到。（會場與交通以主辦單位當屆公告為準）"
   },
   {
     "id": "love-197-cycling-2027",
@@ -4086,8 +4096,8 @@
     "pickupStart": null,
     "feeText": "依組別（估計）",
     "websiteURL": null,
-    "lastVerified": null,
-    "note": "2027 屆尚未公布，日期依歷屆 5 月上旬週六檔期推估（5/8），以主辦單位公告為準。",
+    "lastVerified": "2026-12-25T06:00:00+08:00",
+    "note": "2027 行事曆列 5/8（六）舉行；報名時程尚未公布，以主辦單位公告為準。",
     "scope": "國內",
     "majorTier": "非Majors",
     "country": "台灣",
@@ -4166,7 +4176,7 @@
     "feeText": "依組別（估計）",
     "websiteURL": "https://www.tour-de-okinawa.jp/outline.html",
     "lastVerified": null,
-    "note": "2027 屆尚未公布，日期依歷屆檔期推估，以主辦單位公告為準。依主辦單位原則於 11 月第二個週日及前日週六舉行（2027 年為 11/13–14），報名原則 8/1 中午開始；上屆（2026）第 38 屆為 11/7–8。",
+    "note": "2027 屆尚未公布，日期依歷屆檔期推估，以主辦單位公告為準。依主辦單位原則於 11 月第二個週日及前日週六舉行（2027 年為 11/13–14），報名原則 8/1 中午開始；上屆（2026）第 38 屆為 11/7–8。另有旅行社 2027 行程列為 11/5–11/9，與推估日期不同，訂機票前請先確認官網。",
     "scope": "國際",
     "majorTier": "非Majors",
     "country": "日本",
@@ -4207,7 +4217,7 @@
     "region": "國際",
     "location": "泰國・清萊",
     "distances": [
-      "挑戰組 100K"
+      "UCI 2.1 職業分站賽"
     ],
     "raceDate": "2027-06-28T06:00:00+08:00",
     "registrationStart": null,
@@ -4445,7 +4455,7 @@
     "distances": [
       "跨洲泳渡 6.5K"
     ],
-    "raceDate": "2027-07-25T06:00:00+08:00",
+    "raceDate": "2027-08-22T06:00:00+08:00",
     "registrationStart": null,
     "registrationEnd": null,
     "lotteryDate": null,
@@ -4454,7 +4464,7 @@
     "feeText": "依組別（估計）",
     "websiteURL": null,
     "lastVerified": null,
-    "note": "2027 屆尚未公布，日期依歷屆 7 月檔期推估，以主辦單位公告為準。",
+    "note": "2027 屆尚未公布，日期依近年 8 月下旬週日推估，以主辦單位公告為準。2025 屆為 8/24、2026 屆為 8/23。",
     "scope": "國際",
     "majorTier": "非Majors",
     "country": "土耳其",
