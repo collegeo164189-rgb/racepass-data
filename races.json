@@ -1349,34 +1349,6 @@
     "transportInfo": "會場橫山愛情森林公園位於合興車站旁，可搭臺鐵內灣線至合興車站步行前往，或由新竹車站轉乘內灣線列車抵達。車站周邊停車位有限，桐花季假日車潮多，開車或騎車者請提早抵達並依現場指示停放。清晨集合、內灣線首班車依出發地可能趕不上，建議前一晚住新竹或橫山一帶，或共乘前往。"
   },
   {
-    "id": "changhua-139-2027",
-    "name": "彰化139縣道馬拉松",
-    "region": "中部",
-    "location": "彰化縣彰化市八卦山",
-    "distances": [
-      "全馬 42K",
-      "半馬 21K",
-      "10K"
-    ],
-    "raceDate": "2027-10-17T06:00:00+08:00",
-    "registrationStart": null,
-    "registrationEnd": null,
-    "lotteryDate": null,
-    "paymentDeadline": null,
-    "pickupStart": null,
-    "feeText": "未公布",
-    "websiteURL": null,
-    "lastVerified": null,
-    "note": "近年未見續辦公告，2027 是否舉辦待主辦單位確認；最近一屆為 2018 年，顯示日期依歷屆檔期推估。",
-    "scope": "國內",
-    "majorTier": "非Majors",
-    "country": "台灣",
-    "entryMethod": "",
-    "timeZoneNote": "",
-    "sportType": "路跑",
-    "transportInfo": "會場位於八卦山區，可搭火車至彰化站後轉乘公車或計程車上山，步行上山坡度較陡、需預留體力與時間。山區道路與會場周邊停車位有限，自行開車或騎車建議提早抵達並配合交管。清晨集合時火車首班車未必能銜接，外縣市跑者建議前一晚住宿彰化市區或共乘前往。（會場與交通以主辦單位當屆公告為準）"
-  },
-  {
     "id": "yunlin-huwei-2027",
     "name": "虎馬全國烤雞馬拉松",
     "region": "中部",
@@ -3365,33 +3337,6 @@
     "transportInfo": "會場在宜蘭冬山河生態綠舟，緊鄰冬山火車站，可搭火車至冬山站後步行前往，或自羅東站轉乘公車、計程車。單車建議開車載運，或以攜車袋搭火車攜帶並留意台鐵攜車規定。交車與檢錄多在賽前一日或清晨，建議前一晚住冬山或羅東一帶，會場停車位有限請提早到。"
   },
   {
-    "id": "sun-moon-lake-triathlon-2027",
-    "name": "日月潭鐵人三項",
-    "region": "中部",
-    "location": "南投日月潭",
-    "distances": [
-      "51.5",
-      "25.75"
-    ],
-    "raceDate": "2027-09-19T06:00:00+08:00",
-    "registrationStart": null,
-    "registrationEnd": null,
-    "lotteryDate": null,
-    "paymentDeadline": null,
-    "pickupStart": null,
-    "feeText": "未公布",
-    "websiteURL": null,
-    "lastVerified": null,
-    "note": "最近一屆為2014年，近年未見續辦公告，2027是否舉辦待主辦單位確認。",
-    "scope": "國內",
-    "majorTier": "非Majors",
-    "country": "台灣",
-    "entryMethod": "先到先得",
-    "timeZoneNote": "",
-    "sportType": "三鐵",
-    "transportInfo": "日月潭一帶無鐵路直達，建議搭高鐵至台中站轉乘客運至日月潭水社，再依會場位置轉乘公車或計程車。單車建議開車載運或事先託運，若搭客運攜車請先向業者確認攜車袋規定。交車與檢錄多在賽前一日或清晨，建議前一晚住日月潭周邊，環潭道路停車與交管請提早規劃（會場與交通以主辦單位當屆公告為準）。"
-  },
-  {
     "id": "weifen-canal-triathlon-2027",
     "name": "tSt新北微風鐵人賽（鐵人三項）",
     "region": "北部",
@@ -3417,33 +3362,6 @@
     "timeZoneNote": "",
     "sportType": "三鐵",
     "transportInfo": "會場在大台北都會公園微風運河周邊，可搭捷運至三重站或台北橋站，再步行或騎車進入疏洪道前往轉換區，實際距離依當屆轉換區位置而定。單車可直接騎乘前往，或以攜車袋搭捷運並留意捷運攜車時段與規定，開車載運亦可。領物資與交車多在賽前一日辦理，疏洪道周邊停車位有限，賽日清晨請提早到。"
-  },
-  {
-    "id": "tongxiao-triathlon-2027",
-    "name": "苗栗通霄鐵人三項",
-    "region": "中部",
-    "location": "苗栗通霄海水浴場",
-    "distances": [
-      "51.5",
-      "25.75"
-    ],
-    "raceDate": "2027-05-15T06:00:00+08:00",
-    "registrationStart": null,
-    "registrationEnd": null,
-    "lotteryDate": null,
-    "paymentDeadline": null,
-    "pickupStart": null,
-    "feeText": "51.5 約 NT$3,200（估計）",
-    "websiteURL": null,
-    "lastVerified": null,
-    "note": "LAVA通霄站最後一屆為2017年，近年未見續辦公告，2027是否舉辦待主辦單位確認。",
-    "scope": "國內",
-    "majorTier": "非Majors",
-    "country": "台灣",
-    "entryMethod": "先到先得",
-    "timeZoneNote": "",
-    "sportType": "三鐵",
-    "transportInfo": "會場在苗栗通霄海水浴場，可搭火車至通霄站，再步行或搭短程計程車前往海水浴場。單車建議開車載運，或以攜車袋搭火車攜帶並留意台鐵攜車規定。交車與檢錄多在賽前一日或清晨，建議前一晚住通霄或苑裡一帶，會場停車位有限請提早到（會場與交通以主辦單位當屆公告為準）。"
   },
   {
     "id": "anping-triathlon-2027",
@@ -4420,32 +4338,6 @@
     "timeZoneNote": "",
     "sportType": "游泳",
     "transportInfo": "會場在金門烈嶼習山湖公園海灣，可飛抵金門尚義機場，轉乘計程車或租車至水頭碼頭搭船至烈嶼，再轉乘前往習山湖。泳具輕便攜帶即可，更衣與寄物安排以主辦單位公告為準。往返烈嶼需配合船班，建議提前一天抵達金門或烈嶼住宿，賽日清晨預留充足轉乘時間（會場與交通以主辦單位當屆公告為準）。"
-  },
-  {
-    "id": "miaoli-mingde-reservoir-swim-2027",
-    "name": "苗栗明德水庫長泳",
-    "region": "中部",
-    "location": "苗栗明德水庫",
-    "distances": [
-      "長泳 3K"
-    ],
-    "raceDate": "2027-08-22T06:00:00+08:00",
-    "registrationStart": null,
-    "registrationEnd": null,
-    "lotteryDate": null,
-    "paymentDeadline": null,
-    "pickupStart": null,
-    "feeText": "依組別（估計）",
-    "websiteURL": null,
-    "lastVerified": null,
-    "note": "近年未見續辦公告，2027 是否舉辦待主辦單位確認。已知最後一屆為 2019 屆。",
-    "scope": "國內",
-    "majorTier": "非Majors",
-    "country": "台灣",
-    "entryMethod": "",
-    "timeZoneNote": "",
-    "sportType": "游泳",
-    "transportInfo": "會場在苗栗明德水庫，可搭火車至苗栗站，再轉乘公車或計程車前往頭屋鄉的明德水庫。泳具輕便攜帶即可，更衣與寄物安排以主辦單位公告為準。賽日清晨水庫周邊停車位有限，建議前一晚住苗栗市區並提早到場（會場與交通以主辦單位當屆公告為準）。"
   },
   {
     "id": "yilan-dongshan-river-swim-2027",
