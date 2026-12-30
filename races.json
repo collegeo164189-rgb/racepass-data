@@ -1561,33 +1561,6 @@
     "transportInfo": "國門廣場就在基隆火車站前的港邊，搭火車至基隆站步行即可抵達，國道客運至基隆轉運站後步行亦可。市區停車位有限且賽日周邊交管，建議搭乘大眾運輸前往。清晨集合時外縣市火車首班車未必能銜接，建議前一晚住宿基隆市區或提早確認班次。（會場與交通以主辦單位當屆公告為準）"
   },
   {
-    "id": "penghu-summer-2027",
-    "name": "Run in Penghu 主題路跑",
-    "region": "離島",
-    "location": "澎湖縣馬公市",
-    "distances": [
-      "11K",
-      "5K"
-    ],
-    "raceDate": "2027-01-17T06:00:00+08:00",
-    "registrationStart": null,
-    "registrationEnd": null,
-    "lotteryDate": null,
-    "paymentDeadline": null,
-    "pickupStart": null,
-    "feeText": "費用依官方簡章公告",
-    "websiteURL": null,
-    "lastVerified": null,
-    "note": "2027 屆尚未公布，日期依歷屆檔期推估，以主辦單位公告為準。2026 屆於 1 月 18 日舉行，主辦單位為澎湖縣政府。截至 2026/12/28 未查到 2027 屆公告，賽期很可能調整或未舉辦，請勿先訂交通與住宿。",
-    "scope": "國內",
-    "majorTier": "非Majors",
-    "country": "台灣",
-    "entryMethod": "",
-    "timeZoneNote": "",
-    "sportType": "路跑",
-    "transportInfo": "澎湖無鐵路，須先搭機至澎湖機場再轉公車或計程車至馬公市區，或搭船至馬公港後步行、搭計程車前往會場。島上可租機車或汽車代步，但會場周邊停車位有限，請提早抵達並配合交管。機票與船票賽事週末容易客滿，建議提早訂票並於前一晚抵達馬公住宿。（會場與交通以主辦單位當屆公告為準）"
-  },
-  {
     "id": "nantou-jiji-2027",
     "name": "集集濁水溪半程國際馬拉松",
     "region": "中部",
@@ -3647,32 +3620,6 @@
     "timeZoneNote": "英國比台灣慢 7–8 小時",
     "sportType": "三鐵",
     "transportInfo": "最近機場為卡地夫機場（CWL），布里斯托機場（BRS）亦可，落地後多租車自駕至 Tenby，或搭火車經 Swansea 轉乘至 Tenby 站。會場在 Tenby 鎮中心與海灘一帶，賽事週末通常有 Carew 停車場接駁巴士進鎮（以當屆公告為準）。住宿建議住 Tenby 鎮上並提早預訂；攜單車箱自駕請選大車，搭火車則先確認單車載運規定。"
-  },
-  {
-    "id": "ironman-703-bangsaen-2027",
-    "name": "IRONMAN 70.3 Bangsaen",
-    "region": "國際",
-    "location": "泰國・邦盛",
-    "distances": [
-      "113"
-    ],
-    "raceDate": "2027-02-21T06:00:00+08:00",
-    "registrationStart": null,
-    "registrationEnd": null,
-    "lotteryDate": null,
-    "paymentDeadline": null,
-    "pickupStart": null,
-    "feeText": "費用依官方簡章公告",
-    "websiteURL": "https://www.ironman.com/im703-bangsaen",
-    "lastVerified": null,
-    "note": "官方尚未公布 2027 屆，截至 2026/12/28 亞洲區 IRONMAN 賽事清單未列此站，很可能不在 2 月舉行或停辦。顯示日期僅依歷屆推估，請勿先訂機票與住宿。",
-    "scope": "國際",
-    "majorTier": "非Majors",
-    "country": "泰國",
-    "entryMethod": "先到先得（早鳥價）",
-    "timeZoneNote": "泰國比台灣慢 1 小時",
-    "sportType": "三鐵",
-    "transportInfo": "曼谷素萬那普機場（BKK）或廊曼機場（DMK）可搭計程車、包車前往邦盛（Bangsaen），歷屆通常有官方機場接駁可預約（以當屆公告為準）。會場在邦盛海灘一帶，轉換區與終點集中在海濱。住宿建議住邦盛海灘沿線近轉換區；單車託運請預留組車與交車時間。（會場與交通以主辦單位當屆公告為準）"
   },
   {
     "id": "tainan-duathlon-2027",
